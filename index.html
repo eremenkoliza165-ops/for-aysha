@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для Айши 💕 | 2 мая</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #f5af19 0%, #f12711 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', 'Arial', sans-serif;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 40px;
+            padding: 45px 35px;
+            max-width: 550px;
+            text-align: center;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+            animation: fadeInUp 0.8s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .heart {
+            font-size: 90px;
+            cursor: pointer;
+            transition: transform 0.3s;
+            display: inline-block;
+            animation: floatHeart 3s infinite;
+        }
+
+        @keyframes floatHeart {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .heart:hover {
+            transform: scale(1.2);
+        }
+
+        .heart.clicked {
+            animation: heartbeat 0.4s ease;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.4); }
+            100% { transform: scale(1); }
+        }
+
+        h1 {
+            background: linear-gradient(135deg, #f5af19, #f12711);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin: 20px 0 10px;
+            font-size: 2.2em;
+        }
+
+        .date-box {
+            background: #fff3e0;
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 50px;
+            margin: 15px 0;
+        }
+
+        .date {
+            color: #e67e22;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        .flag {
+            font-size: 40px;
+            margin: 10px 0;
+            letter-spacing: 15px;
+        }
+
+        .message {
+            color: #555;
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin: 20px 0;
+        }
+
+        .memory {
+            background: linear-gradient(135deg, #fff3e0, #ffe0b3);
+            padding: 25px;
+            border-radius: 25px;
+            margin: 20px 0;
+            border-left: 5px solid #f5af19;
+        }
+
+        .memory p {
+            color: #c0392b;
+            font-size: 1em;
+            margin: 10px 0;
+        }
+
+        .years {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #e67e22;
+            margin: 15px 0;
+        }
+
+        .button {
+            background: linear-gradient(135deg, #f5af19, #f12711);
+            color: white;
+            border: none;
+            padding: 14px 35px;
+            border-radius: 50px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: transform 0.2s;
+            margin: 15px 0;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            transform: scale(1.05);
+        }
+
+        .hidden-message {
+            display: none;
+            margin-top: 20px;
+            padding: 20px;
+            background: #e8f5e9;
+            border-radius: 20px;
+            color: #2e7d32;
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        .hidden-message.show {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .footer {
+            margin-top: 25px;
+            font-size: 0.85em;
+            color: #aaa;
+        }
+
+        .russia-kazakhstan {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 15px 0;
+            font-size: 30px;
+        }
+
+        .city {
+            font-size: 0.8em;
+            color: #999;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="heart" id="heart">💖</div>
+        
+        <h1>Для Айши ✨</h1>
+        
+        <div class="flag">
+            🇷🇺  🇰🇿
+        </div>
+        
+        <div class="date-box">
+            <span class="date">🎂 2 мая — наш маленький праздник! 🎂</span>
+        </div>
+        
+        <div class="years" id="yearsCounter">
+            1 год нашей дружбы! 🎉
+        </div>
+        
+        <div class="memory">
+            <p>🌸 Я создала флуд, и ты написала мне первой...</p>
+            <p>🌍 Ты из Казахстана, я из России</p>
+            <p>💬 Тысячи километров, но мы всегда рядом</p>
+            <p>✨ С того дня прошёл уже целый год!</p>
+            <p>💕 Спасибо, что ты есть, Айша!</p>
+        </div>
+        
+        <div class="message">
+            «Расстояние не имеет значения,<br>
+            когда дружба идёт от сердца. ❤️»
+        </div>
+        
+        <button class="button" id="surpriseBtn">🌟 Нажми для сюрприза 🌟</button>
+        
+        <div class="hidden-message" id="surpriseMessage">
+            💖 Айша!<br><br>
+            Я так рада, что ты написала мне в тот день в мае!<br>
+            Ты стала для меня настоящим другом, с которым можно поделиться всем.<br>
+            Даже если между нами тысячи километров — мы всегда рядом в мыслях.<br><br>
+            🌟 Спасибо тебе за этот год! 🌟<br><br>
+            Обнимаю тебя крепко-крепко! 🫂💕<br>
+            Твоя подруга навсегда 🤝
+        </div>
+        
+        <div class="russia-kazakhstan">
+            <span>🏔️</span>
+            <span>➡️</span>
+            <span>🌾</span>
+        </div>
+        
+        <div class="footer">
+            2 мая — день, когда началась наша дружба 🤍
+        </div>
+    </div>
+
+    <script>
+        const heart = document.getElementById('heart');
+        const surpriseBtn = document.getElementById('surpriseBtn');
+        const surpriseMessage = document.getElementById('surpriseMessage');
+
+        // Анимация сердечка при клике
+        heart.addEventListener('click', function() {
+            this.classList.add('clicked');
+            setTimeout(() => {
+                this.classList.remove('clicked');
+            }, 400);
+            
+            // Дополнительный эффект - меняем текст на время
+            const originalText = this.textContent;
+            this.textContent = '💘';
+            setTimeout(() => {
+                this.textContent = originalText;
+            }, 400);
+        });
+
+        // Показ скрытого сообщения
+        surpriseBtn.addEventListener('click', function() {
+            surpriseMessage.classList.toggle('show');
+            if (surpriseMessage.classList.contains('show')) {
+                this.textContent = '✨ Спрятать сюрприз ✨';
+                this.style.background = 'linear-gradient(135deg, #27ae60, #2ecc71)';
+            } else {
+                this.textContent = '🌟 Нажми для сюрприза 🌟';
+                this.style.background = 'linear-gradient(135deg, #f5af19, #f12711)';
+            }
+        });
+
+        // Счётчик лет (можно обновлять каждый год)
+        const startDate = new Date(2024, 4, 2); // 2 мая 2024
+        const today = new Date();
+        let years = today.getFullYear() - startDate.getFullYear();
+        const monthDiff = today.getMonth() - startDate.getMonth();
+        if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < startDate.getDate())) {
+            years--;
+        }
+        
+        if (years > 0) {
+            document.getElementById('yearsCounter').innerHTML = years + ' ' + getYearsWord(years) + ' нашей дружбы! 🎉';
+        }
+        
+        function getYearsWord(y) {
+            if (y % 10 === 1 && y % 100 !== 11) return 'год';
+            if (y % 10 >= 2 && y % 10 <= 4 && (y % 100 < 10 || y % 100 >= 20)) return 'года';
+            return 'лет';
+        }
+    </script>
+</body>
+</html>
